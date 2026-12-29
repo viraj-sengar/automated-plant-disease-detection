@@ -1,0 +1,42 @@
+{
+  "dataset_mode": "sample_demo",
+  "data_dir": "C:\\Users\\tulla\\OneDrive\\Apps\\Automated Plant Diasease\\data\\sample_plantvillage",
+  "device": "CPU",
+  "num_classes": 10,
+  "splits": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "primary_model": {
+    "architecture": "efficientnet_b0",
+    "checkpoint": "C:\\Users\\tulla\\OneDrive\\Apps\\Automated Plant Diasease\\models\\plant_disease_model.pt",
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "train_seconds": 733.6
+  },
+  "comparison": [
+    {
+      "architecture": "baseline_cnn",
+      "display_name": "Baseline CNN",
+      "accuracy": 0.8333333333333334,
+      "precision_weighted": 0.8466666666666667,
+      "recall_weighted": 0.8333333333333334,
+      "f1_weighted": 0.8219685242518059,
+      "train_seconds": 185.01,
+      "final_val_acc": 0.9222222222222223
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "display_name": "Transfer (efficientnet_b0)",
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0,
+      "train_seconds": 733.6,
+      "final_val_acc": 1.0
+    }
+  ]
+}

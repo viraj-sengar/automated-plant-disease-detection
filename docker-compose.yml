@@ -1,0 +1,9 @@
+services:
+  automated-plant-disease-detection:
+    build: .
+    container_name: automated-plant-disease-detection
+    ports:
+      - "${PORT:-8501}:8501"
+    environment:
+      - PORT=8501
+    restart: unless-stopped
